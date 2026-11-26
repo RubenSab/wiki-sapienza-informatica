@@ -1,7 +1,7 @@
 ---
-updated_at: 2026-10-15T12:52:40.878+02:00
+updated_at: 2026-11-19T08:53:31.785+01:00
 ---
-Chiamiamo $LP$ la logica proposizionale, cioè l'insieme di tutte le formule rappresentabili con la [[sintassi]] della logica proposizionale (una delle interpretazioni dell'[[algebra di Boole]]) e chiamiamo $S$ il suo insieme di simboli (simboli proposizionali).
+Chiamiamo $LP$ la [[logica]] proposizionale, cioè l'insieme di tutte le formule rappresentabili con la [[sintassi]] della logica proposizionale (una delle interpretazioni dell'[[algebra di Boole]]) e chiamiamo $S$ il suo insieme di simboli (simboli proposizionali).
 
 $X \in S \rightarrow X \in LP$
 $P, Q \in LP$

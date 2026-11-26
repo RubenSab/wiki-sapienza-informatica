@@ -4,50 +4,16 @@
     "type": "split",
     "children": [
       {
-        "id": "51d8466fa047305a",
+        "id": "5e1d05b9fdf59ee1",
         "type": "tabs",
-        "dimension": 48.748159057437405,
         "children": [
           {
-            "id": "519f5a20a1e745e6",
-            "type": "leaf",
-            "state": {
-              "type": "webviewer",
-              "state": {
-                "url": "https://archive.org/details/introduction-to-the-theory-of-computation-michael-sipser/page/143/mode/1up",
-                "title": "Introduction To The Theory Of Computation : Free Download, Borrow, and Streaming : Internet Archive",
-                "mode": "webview"
-              },
-              "icon": "globe-2",
-              "title": "Introduction To The Theory Of Computation : Free Download, Borrow, and Streaming : Internet Archive"
-            }
-          }
-        ]
-      },
-      {
-        "id": "4509724f8bf84da7",
-        "type": "tabs",
-        "dimension": 51.25184094256259,
-        "children": [
-          {
-            "id": "e7a7b303c61786dc",
-            "type": "leaf",
-            "pinned": true,
-            "state": {
-              "type": "graph",
-              "state": {},
-              "pinned": true,
-              "icon": "lucide-git-fork",
-              "title": "Graph view"
-            }
-          },
-          {
-            "id": "67d08de37c5a556b",
+            "id": "3f4edc3b16d1b694",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Automi calcolabilità e complessità/macchina di Turing (TM).md",
+                "file": "Interdisciplinare/semantica.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -62,11 +28,107 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "macchina di Turing (TM)"
+              "title": "semantica"
+            }
+          },
+          {
+            "id": "dd5fc1bf0f81e760",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Linguaggi di programmazione/correttezza (Bozza).md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "correttezza (Bozza)"
+            }
+          },
+          {
+            "id": "10fa3ca3655db0e1",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Linguaggi di programmazione/metodo delle invarianti.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "metodo delle invarianti"
+            }
+          },
+          {
+            "id": "6f402246e37c3487",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Linguaggi di programmazione/logica di Hoare.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "logica di Hoare"
+            }
+          },
+          {
+            "id": "8142780bcfb98a51",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Linguaggi di programmazione/algebra induttiva.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "algebra induttiva"
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -125,7 +187,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "biunivo",
+                "query": "hoare",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -186,7 +248,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "architettura degli elaboratori/hazard.md",
+                "file": "Linguaggi di programmazione/Untitled.md",
                 "collapseAll": true,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -196,7 +258,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Backlinks for hazard"
+              "title": "Backlinks"
             }
           },
           {
@@ -229,18 +291,17 @@
             "state": {
               "type": "file-properties",
               "state": {
-                "file": "calcolo delle probabilità/coefficiente binomiale.md"
+                "file": "Linguaggi di programmazione/Untitled.md"
               },
               "icon": "lucide-info",
-              "title": "File properties for coefficiente binomiale"
+              "title": "File properties"
             }
           }
         ]
       }
     ],
     "direction": "horizontal",
-    "width": 280.1500244140625,
-    "collapsed": true
+    "width": 280.1500244140625
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -257,44 +318,44 @@
       "obsidian-excalidraw-plugin:Create new drawing": false
     }
   },
-  "active": "67d08de37c5a556b",
+  "active": "6f402246e37c3487",
   "lastOpenFiles": [
-    "Linguaggi di programmazione/linguaggio.md",
-    "Automi calcolabilità e complessità/macchina di Turing (TM).md",
-    "Automi calcolabilità e complessità/configurazione.md",
-    "Automi calcolabilità e complessità/Automi calcolabilità e complessità.md",
-    "Interdisciplinare/automa.md",
-    "calcolabilità.md",
-    "Automi calcolabilità e complessità/riduzione.md",
-    "Algebra/teorema di Rouché-Capelli.md",
-    "Calcolo differenziale/teorema ponte.md",
-    "Metodi matematici per l'informatica/esercizi/dimostrazione della numerabilità con l'induzione.md",
-    "Interdisciplinare/funzione.md",
-    "Metodi matematici per l'informatica/funzione caratteristica di un insieme.md",
-    "Algebra/corrispondenza.md",
-    "Algebra/applicazione biiettiva o biiezione.md",
-    "Interdisciplinare/cardinalità.md",
-    "Progettazione di algoritmi/tecnica della programmazione dinamica.md",
-    "Untitled.md",
-    "Progettazione di algoritmi/Progettazione di algoritmi.md",
-    "Progettazione di algoritmi/Esercizi sulla programmazione dinamica.md",
-    "Automi calcolabilità e complessità/indecidibilità di A di TM.md",
-    "Automi calcolabilità e complessità/Pasted image 20261118085932.png",
-    "Excalidraw/Drawing 2026-11-18 08.55.32.excalidraw.md",
-    "Introduzione agli algoritmi/introduzione agli algoritmi.md",
-    "Linguaggi di programmazione/logica di Hoare.md",
-    "Linguaggi di programmazione/regola di inferenza.md",
-    "Linguaggi di programmazione/Linguaggio IMP.md",
     "Linguaggi di programmazione/Linguaggi di programmazione.md",
+    "Linguaggi di programmazione/metodo delle invarianti.md",
+    "Linguaggi di programmazione/algebra induttiva.md",
+    "Linguaggi di programmazione/lemma di Lamback.md",
+    "Linguaggi di programmazione/Proto System T.md",
+    "Linguaggi di programmazione/correttezza (Bozza).md",
+    "Linguaggi di programmazione/correttezza.md",
+    "Linguaggi di programmazione/invariante.md",
+    "Linguaggi di programmazione/effetto computazionale (side effect).md",
+    "Interdisciplinare/semantica.md",
+    "Linguaggi di programmazione/logica di Hoare.md",
+    "Linguaggi di programmazione/Untitled.md",
+    "Linguaggi di programmazione/morfismi tra algebre.md",
+    "Calcolo differenziale/numeri naturali.md",
+    "Excalidraw/Drawing 2026-11-26 10.10.28.excalidraw.md",
+    "Linguaggi di programmazione/Linguaggio IMP.md",
+    "Linguaggi di programmazione/Pasted image 20261126101706.png",
+    "Linguaggi di programmazione/Pasted image 20261126101653.png",
+    "Excalidraw/Drawing 2026-11-26 10.10.28.excalidraw.png",
+    "Algebra/omomorfismo.md",
+    "Algebra/primo teorema dell'omomorfismo.md",
+    "Linguaggi di programmazione/sintassi astratta.md",
+    "Metodi matematici per l'informatica/sintassi.md",
+    "Untitled.md",
+    "Linguaggi di programmazione/Pasted image 20261126090809.png",
+    "Excalidraw/Drawing 2026-11-26 09.04.32.excalidraw.md",
+    "Linguaggi di programmazione/Pasted image 20261126090751.png",
+    "Linguaggi di programmazione/Standard Meta Language (SML).md",
+    "Automi calcolabilità e complessità/Automi calcolabilità e complessità.md",
+    "Linguaggi di programmazione/scoping statico.md",
+    "Automi calcolabilità e complessità/macchina di Turing (TM).md",
+    "Excalidraw/Pasted Image 20261119102122_860.png",
+    "Automi calcolabilità e complessità/Pasted image 20261118085932.png",
     "Automi calcolabilità e complessità/Pasted image 20261106101249.png",
     "Automi calcolabilità e complessità/Pasted image 20261106083713.png",
     "Automi calcolabilità e complessità/Pasted image 20261106083657.png",
-    "Automi calcolabilità e complessità/Pasted image 20261106083647.png",
-    "Automi calcolabilità e complessità/Pasted image 20261104092418.png",
-    "Automi calcolabilità e complessità/Pasted image 20261104092144.png",
-    "Pasted image 20261024114628.png",
-    "Linguaggi di programmazione/Pasted image 20261001101225.png",
-    "Linguaggi di programmazione/Pasted image 20261001101235.png",
     "Excalidraw",
     "Multicore",
     "Ingegneria del software",

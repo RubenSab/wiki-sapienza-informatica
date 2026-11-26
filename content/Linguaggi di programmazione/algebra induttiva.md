@@ -1,7 +1,7 @@
 ---
-updated_at: 2026-10-15T11:53:47.779+02:00
+updated_at: 2026-11-26T10:39:48.647+01:00
 ---
-> Un'[[algebra eterogenea|algebra]] $(A, \gamma)$ si dice **[[induzione|induttiva]]** quando:
+> Un'[[algebra eterogenea|algebra]] $e$ si dice **[[induzione|induttiva]]** quando:
 
 1. Tutte le $\gamma$ sono *[[funzione#^b987df|iniettive]]*.
 2. Tutte le $\gamma$ hanno *immagini disgiunte*.
@@ -83,6 +83,8 @@ Sarebbe impossibile dimostrare induttivamente una proprietà per tutti gli eleme
 
 ### Cosa succede se si toglie il quarto assioma? (Iniettività di $\text{succ}(n)$)
 
+^828ca7
+
 Consideriamo un'algebra su $\{0, 1\}$ dove $\text{succ}(0) = 1$, $\text{succ}(1) = 1$, $\text{not}(\text{true}) = \text{false}$, $\text{not}(\text{false}) = \text{true}$.
 
 Definiamo una [[funzione]] $\text{is-even}$ per casi:
@@ -94,7 +96,15 @@ $$
 \end{cases}
 $$
 
-Si può dimostrare che $\text{true} = \text{false}$, quindi questa matematica non è valida.
+Si può dimostrare che $\text{true} = \text{false}$, quindi questa non è un'algebra induttiva.
+
+#### Osservazione su quest'algebra
+
+^ada79c
+
+![[Pasted image 20261126090809.png]]
+
+Per il [[lemma di Lamback]], deve esistere un'unico omomorfismo tra $\mathbb{N}$ (induttiva) e $\mathbb{B}$ (non induttiva), quindi quell'omomorfismo è $\text{is-even}$.
 
 ### Cosa succede se si toglie il quinto assioma? (Induzione)
 

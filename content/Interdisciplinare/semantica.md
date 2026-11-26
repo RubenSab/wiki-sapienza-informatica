@@ -1,7 +1,16 @@
 ---
-updated_at: 2026-03-30T10:37:51.061+02:00
+updated_at: 2026-11-26T12:11:12.787+01:00
 ---
-# Esempio di formula
+- **Semantica notazionale**: è basata sulla descrizione di oggetti matematici, risponde alla domanda "a quale oggetto matematico corrisponde un'[[espressione]]?".
+- **Semantica operazionale**: è basata sulla computazione, risponde alla domanda "come fare un calcolo? (sequenza [[algoritmo|algoritmica]] di step di una [[automa|macchina astratta]])".
+- **Semantica assiomatica**: è basata sulla deduzione logica, risponde alla domanda "questa cosa è derivabile dagli assiomi?" è utile per dimostrare la [[correttezza (Bozza)]] dei programmi.
+
+Ad esempio la [[logica di Hoare]] è definita tramite la sua semantica operazionale; però, volendola interpretare notazionalente, la tripla $\{A\}\ p\ \{B\}$ potrebbe essere $\forall S\quad A(S) = B(p(S))$ cioè $A(X) =$ le precondizioni $A$ valgono sullo stato $X$;
+  $B(X) =$ le postcondizioni $B$ valgono sullo stato $X$; $p$ è un [[programma]] che prende come argomento lo stato iniziale $X$ è restituisce lo stato finale $p(X)$.
+
+
+
+# Esempio di formula FOL (Basi di dati 2)
 
 Siano $\mathcal{F}, \mathcal{P}, \mathcal{V}$:
 

@@ -1,5 +1,5 @@
 ---
-updated_at: 2026-03-31T10:55:12.111+02:00
+updated_at: 2026-11-19T10:26:47.597+01:00
 ---
 *(Vedi [[Basi di dati]])*
 
@@ -10,7 +10,7 @@ updated_at: 2026-03-31T10:55:12.111+02:00
 - [[fasi dello sviluppo del software]]
 - [[UML (Unified Modeling Language)]]
 - [[documenti di specifica]]
-- [[logica del primo ordine]]
+- logica del primo ordine
 - [[semantica]]
 
 ---

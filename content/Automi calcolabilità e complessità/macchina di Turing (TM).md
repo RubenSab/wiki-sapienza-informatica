@@ -1,5 +1,5 @@
 ---
-updated_at: 2026-11-18T11:47:48.062+01:00
+updated_at: 2026-11-25T19:16:24.661+01:00
 ---
 Cattura l'essenza della computazione moderna in modo semplice. Può eseguire ogni computazione.
 
@@ -118,20 +118,20 @@ Ad esempio si può [[funzioni di codifica e decodifica|codificare]] un [[grafo]]
 
 ### Addirittura si possono codificare gli [[automa|automi]] in stringhe
 
-Ad esempio si può creare una TM che decide se un [[automa deterministico a stati finiti (DFA)]] accetta una stringa data.
+Ad esempio si può creare una TM $M$ che decide se un [[automa deterministico a stati finiti (DFA)]] accetta una stringa data.
 
 $$
-A_{DFA} = \{\langle B, w\rangle:\ B \in \text{DFA},\ w \in L(B)\}
+A_{\text{DFA}} = \{\langle B, w\rangle:\ B \in \text{DFA},\ w \in L(B)\}
 $$
 
-($\text{DFA}$ è l'insieme di tutti i DFA)
+Il linguaggio $A_{\text{DFA}}$ contiene tutte le codifiche di tutti i dfa insieme a tutte le stringhe che il DFA accetta. Il problema di decidere se $B$ accetta $w$ si riduce a testare se un $\langle B, w \rangle$ è una stringa $\in A_{\text{DFA}}$.
 
 > Spoiler: Se $B$ fosse una TM, $A_{\text{TM}}$ **non sarebbe** decidibile.
 
 Idea algoritmica:
 
 - Su input $\langle B, w \rangle$ la $\text{TM}$ deve simulare una esecuzione del DFA $B$ su $w$.
-- Se la simulazione termina su uno stato accettante, la $\text{TM}$, altrimenti rifiuta.
+- Se la simulazione di $B$ termina su uno stato accettante, la $\text{TM}$ accetta, altrimenti rifiuta.
 
 Implementazione ad alto livello:
 
@@ -140,20 +140,25 @@ Implementazione ad alto livello:
 Posso immaginarmi la $\delta$ come sequenza di stringhe separate da $\#$.
 
 - Per comodità posso anche pensare di avere la $\delta$ su un nastro apposito. Un nastro che memorizza solo $w$ e un nastro per tenere traccia dello stato del DFA.
-- Al $t$-esimo passo di computazione leggo lo stato del DFA, leggo carattere in input sul nastro contentente $w$, scorro le $\langle \delta \rangle$ per capire lo stato di arrivo e aggiorno lo stato sull'ultimo nastro.
+- Al $t$-esimo passo di computazione leggo lo stato del DFA, leggo il carattere corrente in input sul nastro contentente $w$, scorro le $\langle \delta \rangle$ per capire lo stato di arrivo e aggiorno lo stato sull'ultimo nastro.
 - Accetto se e solo se dopo aver eseguito uno stato nell'ultimo nastro appartiene ad $F$.
 
 ### Codificare gli [[automa non deterministico a stati finiti (NFA)]] in stringhe
 
+Si può creare una TM che decide se un NFA accetta una stringa data.
 $$
 A_{NFA} = \{\langle B, w\rangle:\ B \in \text{NFA},\ w \in L(B)\}
 $$
 
-Idea: definisco $M'$ tale che trasformare $\langle B, w \rangle$ in $\langle C, w \rangle$ dove $C \in \text{DFA}$ e $L(C) = L(B)$.
+Dato che [[equivalenza tra DFA e NFA|i DFA e gli NFA sono equivalenti]], posso definire una TM $M'$ che converte un qualsiasi NFA $B$ nel suo DFA corrispondente $C$ (vale $L(B) = L(C)$); cioè avendo $\langle B, w \rangle$ sul nastro, lo trasforma in $\langle C, w \rangle$.
 
-Poi lancio $M$ di prima su $\langle C, w \rangle$.
+Poi lancio $M$ dell'esempio precedente su $\langle C, w \rangle$.
+
+La TM che risolve il problema sarà quindi una TM che ha come subroutine prima $M'$, poi $M$.
 
 ### Codificare le [[espressioni regolari (regex)]] in stringhe
+
+Si può creare una TM che decide se un NFA accetta una stringa data.
 
 $$
 A_{\text{REX}} = \{\langle R, w \rangle;\ R \in \text{RE}(\Sigma),\ w\ \text{generata da}\ R\}
@@ -161,19 +166,29 @@ $$
 
 ### Esempio concreto: Il test del vuoto sui DFA
 
-Passiamo in input un DFA a una macchina di Turing e lo accettiamo se il DFA non accetta nessuna stringa:
+Passiamo in input un DFA a una macchina di Turing e lo accettiamo se il DFA non accetta nessuna stringa.
 
-$$
-E_{\text{DFA}} = \{\langle B \rangle:\ B \in \text{DFA},\ L(B)=\emptyset\}
-$$
+La TM decide il linguaggio $E_{\text{DFA}}$ di tutti i DFA i cui linguaggi riconosciuti sono vuoti:
+$E_{\text{DFA}} = \{\langle B \rangle:\ B \in \text{DFA},\ L(B)=\emptyset\}$
 
 E lo rifiutiamo altrimenti.
 
-Idea: $L(B) = \emptyset$ (quindi la TM accetta il DFA) se e solo se lo stato finale è raggiungibile dallo stato iniziale. La TM deve fare una [[BFS]] sugli stati del DFA. 
+#### Idea
 
-#todo
+Un DFA accetta una stringa se e solo se esiste un cammino di stati dallo stato start a uno stato accept. Quindi si fa una [[BFS]] sugli stati partendo dallo start: se non si raggiunge alcuno stato accept del DFA, allora la TM accetta $B$, altrimenti lo rifiuta.
+
+#### Implementazione ad alto livello
+
+Su input $\langle A \rangle$, dove $A$ è un DFA:
+
+1. Marchia lo stato start di $A$.
+2. Ripeti finché non sono marchiati nuovi stati:
+	1. Marchia ogni stato che ha una transizione entrante da uno stato già marcato,
+3. Se nessuno stato è marchiato, accetta, altrimenti rifiuta.
 
 ### Altro esempio concreto: Il test dell'uguaglianza
+
+#todo pagina 169
 
 $$
 \text{EQ}_\text{DFA} = \{\langle B, B'\rangle:\ L(B)=L(B')\}

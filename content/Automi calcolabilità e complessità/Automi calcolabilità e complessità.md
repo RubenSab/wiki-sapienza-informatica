@@ -1,5 +1,5 @@
 ---
-updated_at: 2026-11-18T09:09:55.617+01:00
+updated_at: 2026-11-25T10:59:14.758+01:00
 ---
 > Tratta di come si modella la computazione e dei limiti della computazione.
 > [Materiale del corso](https://dventuri83.github.io/teaching/3_acc/), [Libro](https://archive.org/details/introduction-to-the-theory-of-computation-michael-sipser/mode/1up).
@@ -26,6 +26,7 @@ Libro di testo: *Sipser, Introduzione alla teoria della computazione.*
 	- [[Star di Kleene]]
 	- [[non determinismo]]
 	- [[automa non deterministico a stati finiti (NFA)]]
+	- [[equivalenza tra DFA e NFA]]
 	- [[espressioni regolari (regex)]]
 	- [[forma canonica degli NFA]]
 	- [[Generic Non deterministic Finite state Automaton (GNFA)]]
@@ -38,6 +39,6 @@ Libro di testo: *Sipser, Introduzione alla teoria della computazione.*
 		- [[indecidibilità di A di TM]]
 		- [[riduzione]]
 	- [[problemi NP completi]]
-	- [[teoria dell'incompletezza di Godel]]
+	- [[teorema dell'incompletezza di Goedel]]
 	- [[teoria dell'indecidibilità di Turing]]
 - [[complessità (P vs NP)]]

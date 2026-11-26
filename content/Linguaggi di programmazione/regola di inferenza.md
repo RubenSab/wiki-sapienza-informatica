@@ -1,5 +1,5 @@
 ---
-updated_at: 2026-11-12T08:33:26.817+01:00
+updated_at: 2026-11-19T08:53:07.639+01:00
 ---
 Si scrivono con la [[sintassi]]:
 
@@ -7,7 +7,7 @@ $$
 \frac{\text{premesse (separate da uno spazio se sono più di una)}}{\text{conclusione (che si realizza se le premesse sono valide)}}
 $$
 
-Dove *premessa* e *conclusione* sono due formule di logica **predicativa**.
+Dove *premessa* e *conclusione* sono due formule di [[logica]] **predicativa**.
 
 # Sintassi delle forme dei sequenti dei [[linguaggio di programmazione|linguaggi di programmazione]]
 

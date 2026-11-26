@@ -1,7 +1,7 @@
 ---
-updated_at: 2026-07-12T12:13:06.174+02:00
+updated_at: 2026-11-19T08:53:54.105+01:00
 ---
-Rilevare cicli in [[grafo|grafi]] orientati è un problema fondamentale; ad esempio, nel contesto delle dipendenze, un ciclo indica una dipendenza circolare, che è un'incoerenza logica.
+Rilevare cicli in [[grafo|grafi]] orientati è un problema fondamentale; ad esempio, nel contesto delle dipendenze, un ciclo indica una dipendenza circolare, che è un'incoerenza [[logica]].
 
 Si potrebbe pensare che la strategia più semplice da implementare sia una [[DFS|DFS]] che si ferma appena si imbatte in un arco che punta a un nodo già visitato, ma questa strategia è errata, perché non distingue tra i tipi diversi di archi.
 

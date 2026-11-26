@@ -1,5 +1,5 @@
 ---
-updated_at: 2026-11-16T12:25:19.800+01:00
+updated_at: 2026-11-26T12:41:02.503+01:00
 ---
 > [Materiale del corso](http://wwwusers.di.uniroma1.it/~lpara) e [pdf](http://wwwusers.di.uniroma1.it/~lpara/DISPENSE/note.pdf)
 
@@ -11,6 +11,8 @@ updated_at: 2026-11-16T12:25:19.800+01:00
 	- [[algebra induttiva]]
 		- [[algebra induttiva degli alberi binari (finiti)]]
 		- [[morfismi tra algebre]]
+		- [[lemma di Lamback]]
+		- [[Proto System T]]
 	- [[induzione completa]]
 	- [[induzione strutturale]]
 - Linguaggi:
@@ -31,7 +33,7 @@ updated_at: 2026-11-16T12:25:19.800+01:00
 	- [[effetto computazionale (side effect)]]
 	- Programmazione funzionale: La vediamo in due passi, prima passando per *EXP* e poi aumentandolo con le *funzioni*, creando *FUN*.
 		- il [[Linguaggio EXP]]
-		- il [[Linguaggio FUN]]
+		- il [[Linguaggio FUN]] ("definizione operazionale del lambda calculus")
 		- [[curryficazione]]
 		- [[Standard Meta Language (SML)]]
 		- [[codifica di Church]]
@@ -43,5 +45,8 @@ updated_at: 2026-11-16T12:25:19.800+01:00
 	- Programmazione imperativa: La vediamo in due passi, prima passando per *IMP* e poi aumentandolo con le *procedure*, creando *ALL*.
 		- [[Linguaggio IMP]]
 		- [[Linguaggio ALL]]
-- [[dimostrazioni per invarianti]]
-- [[logica di Hoare]]
+- [[logica]]
+	- [[logica di Hoare]] per dimostrare la correttezza dei linguaggi imperativi
+	- [[correttezza]]
+		- [[metodo delle invarianti]]
+- [[Linguaggi di programmazione/Untitled|Untitled]]
