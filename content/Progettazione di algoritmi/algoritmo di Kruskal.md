@@ -78,7 +78,7 @@ class UnionFind():
 				C[i] = ID_u
 ```
 
-[[Complessità temporale]]:
+[[complessità temporale]]:
 
 - Crea: $\Theta(n)$
 - Find: $O(1)$

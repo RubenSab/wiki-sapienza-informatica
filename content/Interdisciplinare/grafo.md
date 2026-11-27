@@ -68,6 +68,8 @@ updated_at: 2026-07-10T10:54:28.663+02:00
 
 > Un cammino è una sequenza di nodi $v_{1}, v_{2}, \ldots, v_{k}$ dove $(v_{i}, v_{i+1})$ è un arco del grafo.
 
+^3d7dec
+
 > Due vertici si dicono **connessi** se esiste un cammino che li collega.
 
 > Una **componente connessa** è un insieme massimo di nodi connessi fra loro. Le componenti connesse [[partizione|partizionano]] i nodi dei **grafi non orientati**.

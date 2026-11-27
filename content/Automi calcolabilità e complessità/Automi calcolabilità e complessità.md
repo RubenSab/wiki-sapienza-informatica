@@ -41,4 +41,4 @@ Libro di testo: *Sipser, Introduzione alla teoria della computazione.*
 	- [[problemi NP completi]]
 	- [[teorema dell'incompletezza di Goedel]]
 	- [[teoria dell'indecidibilità di Turing]]
-- [[complessità (P vs NP)]]
+- [[complessità]]

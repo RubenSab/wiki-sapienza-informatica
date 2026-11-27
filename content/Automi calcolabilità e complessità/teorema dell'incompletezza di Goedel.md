@@ -1,11 +1,11 @@
 ---
-updated_at: 2026-11-25T09:36:11.915+01:00
+updated_at: 2026-11-27T08:38:30.600+01:00
 ---
-> Teorema: Esistono affermazioni matematiche indipendenti, ovvero che non si possono dimostrare vere o false.
+> Teorema: Esistono affermazioni matematiche **indipendenti**, ovvero che non si possono dimostrare vere o false.
 
 Dimostra che l'aritmetica è [[logica|incompleta]], addirittura *qualunque* sua assiomatizzazione è incompleta. Non riguarda solo l'aritmetica, ma ogni cosa vagamente interessante (cioè che può esprimere *nel linguaggio stesso* la nozione di verità: il linguaggio riesce a ragionare su se stesso con formule come "la formula $F$ è falsa", in altre parole ha proprietà di [[primo e secondo ordine|secondo ordine]]) è inevitabilmente incompleta.
 
-Si lega ai [[problemi NP completi]] tramite la [[teoria dell'incompletezza di Turing]].
+Si lega ai [[P vs NP|problemi NP completi]] tramite la [[teoria dell'incompletezza di Turing]].
 
 # Sistemi di prova
 
@@ -65,6 +65,8 @@ Torniamo al *decisore di prova* $R$ che prova a decidere $\text{L}_{\text{provab
 
 ## Primo teorema di incompletezza
 
+> Ogni sistema di prova $F$ che può esprimere l'aritmetica di base è incompleto.
+ 
 1. Prima dimostriamo che se il $\Pi$ Zermelo-Frenkel è valido, allora non può essere completo.
 2. Poi mostriamo come costruire un'affermazione indipendente.
 3. Infine eliminiamo il concetto di verità usando solo la consistenza.
@@ -110,4 +112,16 @@ Cosa diciamo su $D(\langle D \rangle)$? Siccome ZF è consistente, allora al pi�
 - Se "$D(\langle D \rangle) = \infty$" è dimostrabile, allora $D(\langle D \rangle)$ trova la dimostrazione $w$ di questa affermazione allora termina. Ma allora $\exists$ una prova che in ZF di "$D(\langle D \rangle) \neq \infty$". Questo porta a una contraddizione della consistenza di ZF.
 - Se "$D(\langle D \rangle) \neq \infty$" è dimostrabile, allora $D(\langle D \rangle)$ trova la dimostrazione $w$ di questa affermazione allora termina. Ma allora $\exists$ una prova che in ZF di "$D(\langle D \rangle) = \infty$". Questo porta a una contraddizione della consistenza di ZF.
 
-Abbiamo eliminato il concetto di verità
+Abbiamo eliminato il concetto di verità. $\square$
+
+# Secondo teorema di incompletezza
+
+> Se ZF è consistente allora ZF è incompleto e l'affermazione "ZF è consistente" non è dimostrabile in ZF.
+
+$D(\langle D \rangle)$ non trova una dimostrazione né per $D(\langle D \rangle) \neq \infty$ né per $D(\langle D \rangle) = \infty$, allora va in loop.
+
+Abbiamo dimostrato che se ZF è consistente, $D(\langle D \rangle)= \infty$, cioé va in loop.
+
+Ma allora, da una parte ZF deve essere consistente (altimenti tutto si dimostra per contraddizione), e dall'altra l'affermazione $D(\langle D\rangle) = \infty$ non è dimostrabile.
+
+L'unica via d'uscita è che ZF non può dimostrare l'affermazione "ZF è consistente". $\square$

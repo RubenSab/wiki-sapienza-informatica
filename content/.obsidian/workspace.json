@@ -4,40 +4,28 @@
     "type": "split",
     "children": [
       {
-        "id": "5e1d05b9fdf59ee1",
+        "id": "4509724f8bf84da7",
         "type": "tabs",
         "children": [
           {
-            "id": "3f4edc3b16d1b694",
+            "id": "e7a7b303c61786dc",
             "type": "leaf",
+            "pinned": true,
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Interdisciplinare/semantica.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": true,
-                "backlinkOpts": {
-                  "collapseAll": false,
-                  "extraContext": false,
-                  "sortOrder": "alphabetical",
-                  "showSearch": false,
-                  "searchQuery": "",
-                  "backlinkCollapsed": false,
-                  "unlinkedCollapsed": true
-                }
-              },
-              "icon": "lucide-file",
-              "title": "semantica"
+              "type": "graph",
+              "state": {},
+              "pinned": true,
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
             }
           },
           {
-            "id": "dd5fc1bf0f81e760",
+            "id": "0f0edf12d3b76ede",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Linguaggi di programmazione/correttezza (Bozza).md",
+                "file": "Interdisciplinare/complessità temporale.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -52,16 +40,16 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "correttezza (Bozza)"
+              "title": "complessità temporale"
             }
           },
           {
-            "id": "10fa3ca3655db0e1",
+            "id": "cfe52fe6bef2a2bd",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Linguaggi di programmazione/metodo delle invarianti.md",
+                "file": "Automi calcolabilità e complessità/complessità.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -76,59 +64,11 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "metodo delle invarianti"
-            }
-          },
-          {
-            "id": "6f402246e37c3487",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Linguaggi di programmazione/logica di Hoare.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": true,
-                "backlinkOpts": {
-                  "collapseAll": false,
-                  "extraContext": false,
-                  "sortOrder": "alphabetical",
-                  "showSearch": false,
-                  "searchQuery": "",
-                  "backlinkCollapsed": false,
-                  "unlinkedCollapsed": true
-                }
-              },
-              "icon": "lucide-file",
-              "title": "logica di Hoare"
-            }
-          },
-          {
-            "id": "8142780bcfb98a51",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Linguaggi di programmazione/algebra induttiva.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": true,
-                "backlinkOpts": {
-                  "collapseAll": false,
-                  "extraContext": false,
-                  "sortOrder": "alphabetical",
-                  "showSearch": false,
-                  "searchQuery": "",
-                  "backlinkCollapsed": false,
-                  "unlinkedCollapsed": true
-                }
-              },
-              "icon": "lucide-file",
-              "title": "algebra induttiva"
+              "title": "complessità"
             }
           }
         ],
-        "currentTab": 3
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -187,7 +127,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "hoare",
+                "query": "cammini mini",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -301,7 +241,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 280.1500244140625
+    "width": 280.1500244140625,
+    "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -318,8 +259,20 @@
       "obsidian-excalidraw-plugin:Create new drawing": false
     }
   },
-  "active": "6f402246e37c3487",
+  "active": "0f0edf12d3b76ede",
   "lastOpenFiles": [
+    "Introduzione agli algoritmi/problem solving.md",
+    "Interdisciplinare/complessità temporale.md",
+    "Automi calcolabilità e complessità/complessità.md",
+    "Progettazione di algoritmi/algoritmo per la 2-colorazione dei grafi.md",
+    "Interdisciplinare/classe EXP (EXPonential time).md",
+    "Interdisciplinare/classe NP (Non Polynomial time).md",
+    "Interdisciplinare/classe P (Polynomial time).md",
+    "Interdisciplinare/complessità spaziale.md",
+    "Automi calcolabilità e complessità/teorema dell'incompletezza di Goedel.md",
+    "Automi calcolabilità e complessità/P vs NP.md",
+    "Automi calcolabilità e complessità/Automi calcolabilità e complessità.md",
+    "Linguaggi di programmazione/logica di Hoare.md",
     "Linguaggi di programmazione/Linguaggi di programmazione.md",
     "Linguaggi di programmazione/metodo delle invarianti.md",
     "Linguaggi di programmazione/algebra induttiva.md",
@@ -330,27 +283,15 @@
     "Linguaggi di programmazione/invariante.md",
     "Linguaggi di programmazione/effetto computazionale (side effect).md",
     "Interdisciplinare/semantica.md",
-    "Linguaggi di programmazione/logica di Hoare.md",
     "Linguaggi di programmazione/Untitled.md",
     "Linguaggi di programmazione/morfismi tra algebre.md",
     "Calcolo differenziale/numeri naturali.md",
     "Excalidraw/Drawing 2026-11-26 10.10.28.excalidraw.md",
-    "Linguaggi di programmazione/Linguaggio IMP.md",
     "Linguaggi di programmazione/Pasted image 20261126101706.png",
     "Linguaggi di programmazione/Pasted image 20261126101653.png",
     "Excalidraw/Drawing 2026-11-26 10.10.28.excalidraw.png",
-    "Algebra/omomorfismo.md",
-    "Algebra/primo teorema dell'omomorfismo.md",
-    "Linguaggi di programmazione/sintassi astratta.md",
-    "Metodi matematici per l'informatica/sintassi.md",
-    "Untitled.md",
     "Linguaggi di programmazione/Pasted image 20261126090809.png",
-    "Excalidraw/Drawing 2026-11-26 09.04.32.excalidraw.md",
     "Linguaggi di programmazione/Pasted image 20261126090751.png",
-    "Linguaggi di programmazione/Standard Meta Language (SML).md",
-    "Automi calcolabilità e complessità/Automi calcolabilità e complessità.md",
-    "Linguaggi di programmazione/scoping statico.md",
-    "Automi calcolabilità e complessità/macchina di Turing (TM).md",
     "Excalidraw/Pasted Image 20261119102122_860.png",
     "Automi calcolabilità e complessità/Pasted image 20261118085932.png",
     "Automi calcolabilità e complessità/Pasted image 20261106101249.png",
