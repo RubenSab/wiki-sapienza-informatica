@@ -85,6 +85,8 @@ Per sapere in $O(1)$ a quale componente appartiene ogni nodo, si usa una **lista
 > Una **componente strettamente (o fortemente) connessa (SCC)** di un grafo orientato è un [[sottoinsiemi|sottoinsieme]] massimo di nodi tale che per ogni coppia di nodi $u$ e $v$ appartenenti alla componente esiste un cammino orientato da $u$ a $v$ e un altro da $v$ a $u$.
 > Le componenti connesse partizionano i nodi dei **grafi orientati**.
 
+^a11a4b
+
 - [[algoritmo per calcolare la componente fortemente connessa di un nodo in un grafo orientato]]
 - [[algoritmo di Kosaraju per trovare le componenti fortemente connesse in un grafo orientato]]
 

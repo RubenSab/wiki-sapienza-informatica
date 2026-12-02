@@ -20,12 +20,12 @@
             }
           },
           {
-            "id": "0f0edf12d3b76ede",
+            "id": "cb2acdecaae060c0",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Interdisciplinare/complessità temporale.md",
+                "file": "Automi calcolabilità e complessità/circuito booleano.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -40,31 +40,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "complessità temporale"
-            }
-          },
-          {
-            "id": "cfe52fe6bef2a2bd",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Automi calcolabilità e complessità/complessità.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": true,
-                "backlinkOpts": {
-                  "collapseAll": false,
-                  "extraContext": false,
-                  "sortOrder": "alphabetical",
-                  "showSearch": false,
-                  "searchQuery": "",
-                  "backlinkCollapsed": false,
-                  "unlinkedCollapsed": true
-                }
-              },
-              "icon": "lucide-file",
-              "title": "complessità"
+              "title": "circuito booleano"
             }
           }
         ],
@@ -127,7 +103,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "cammini mini",
+                "query": "intratt",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -241,8 +217,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 280.1500244140625,
-    "collapsed": true
+    "width": 280.1500244140625
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -259,34 +234,36 @@
       "obsidian-excalidraw-plugin:Create new drawing": false
     }
   },
-  "active": "0f0edf12d3b76ede",
+  "active": "cb2acdecaae060c0",
   "lastOpenFiles": [
-    "Introduzione agli algoritmi/problem solving.md",
-    "Interdisciplinare/complessità temporale.md",
+    "Automi calcolabilità e complessità/Untitled.md",
+    "Automi calcolabilità e complessità/circuito booleano.md",
+    "Automi calcolabilità e complessità/forma normale di Chomsky.md",
+    "Interdisciplinare/grafo.md",
+    "Interdisciplinare/classe NP (Non Polynomial time).md",
+    "Automi calcolabilità e complessità/soddisfacibilità.md",
+    "Automi calcolabilità e complessità/Automi calcolabilità e complessità.md",
+    "Automi calcolabilità e complessità/Pasted image 20261202091505.png",
+    "Excalidraw/Drawing 2026-12-02 09.01.37.excalidraw.md",
+    "Automi calcolabilità e complessità/Pasted image 20261202090335.png",
+    "Interdisciplinare/espressioni booleane.md",
+    "Progettazione di sistemi digitali/ottimizzazione delle reti combinatorie.md",
+    "Automi calcolabilità e complessità/macchina di Turing (TM).md",
     "Automi calcolabilità e complessità/complessità.md",
+    "Interdisciplinare/complessità temporale.md",
+    "Introduzione agli algoritmi/problem solving.md",
     "Progettazione di algoritmi/algoritmo per la 2-colorazione dei grafi.md",
     "Interdisciplinare/classe EXP (EXPonential time).md",
-    "Interdisciplinare/classe NP (Non Polynomial time).md",
     "Interdisciplinare/classe P (Polynomial time).md",
     "Interdisciplinare/complessità spaziale.md",
     "Automi calcolabilità e complessità/teorema dell'incompletezza di Goedel.md",
     "Automi calcolabilità e complessità/P vs NP.md",
-    "Automi calcolabilità e complessità/Automi calcolabilità e complessità.md",
     "Linguaggi di programmazione/logica di Hoare.md",
     "Linguaggi di programmazione/Linguaggi di programmazione.md",
     "Linguaggi di programmazione/metodo delle invarianti.md",
     "Linguaggi di programmazione/algebra induttiva.md",
     "Linguaggi di programmazione/lemma di Lamback.md",
     "Linguaggi di programmazione/Proto System T.md",
-    "Linguaggi di programmazione/correttezza (Bozza).md",
-    "Linguaggi di programmazione/correttezza.md",
-    "Linguaggi di programmazione/invariante.md",
-    "Linguaggi di programmazione/effetto computazionale (side effect).md",
-    "Interdisciplinare/semantica.md",
-    "Linguaggi di programmazione/Untitled.md",
-    "Linguaggi di programmazione/morfismi tra algebre.md",
-    "Calcolo differenziale/numeri naturali.md",
-    "Excalidraw/Drawing 2026-11-26 10.10.28.excalidraw.md",
     "Linguaggi di programmazione/Pasted image 20261126101706.png",
     "Linguaggi di programmazione/Pasted image 20261126101653.png",
     "Excalidraw/Drawing 2026-11-26 10.10.28.excalidraw.png",
@@ -295,8 +272,6 @@
     "Excalidraw/Pasted Image 20261119102122_860.png",
     "Automi calcolabilità e complessità/Pasted image 20261118085932.png",
     "Automi calcolabilità e complessità/Pasted image 20261106101249.png",
-    "Automi calcolabilità e complessità/Pasted image 20261106083713.png",
-    "Automi calcolabilità e complessità/Pasted image 20261106083657.png",
     "Excalidraw",
     "Multicore",
     "Ingegneria del software",

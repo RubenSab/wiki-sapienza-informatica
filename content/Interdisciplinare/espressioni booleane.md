@@ -75,13 +75,15 @@ output = 1
 mintermine = $\overline{a}bc$
 ### canoniche POS
 
+^e74b60
+
 > Possono essere scritte nella forma $\text{AND}(\text{maxtermini})$, ad esempio $\text{AND}(M_{0}, M_{3}, M_{6})$, che significa che le righe numero 0 (input: 000), 3 (input: 011) e 6 (input: 110) della tabella di verità valgono **0**. Sono molto adatte per realizzare [[reti OR-TO-AND]].
 #### canoniche POS a partire dalla forma normale
 1. Per tutti i termini somma della forma normale POS a cui manca uno o più letterali, bisogna sommare $(\overline{\text{letterale}}\times \text{letterale})$.
 2. Si applica la **proprietà distributiva** $x+yz=(x+y)(x+z)$
 3. Si eliminano i termini uguali grazie **all'idempotenza**.
 #### canoniche POS a partire dalla tabella di verità
-**POS (Product of Sums)** nella tavola di verità:
+**POS (Product of Sums)** nella tavola di verità: ^995842
 
 - **0** nella funzione → scrivi il **maxtermine** (somma tra variabili)
     - Se la variabile è **1**, la complementi.
