@@ -1,5 +1,5 @@
 ---
-updated_at: 2026-11-26T10:45:58.696+01:00
+updated_at: 2026-12-03T09:02:08.963+01:00
 ---
 #todo
 
@@ -36,4 +36,62 @@ $$
 \begin{cases} \text{rec}\ M\ N\ 0 = M \\
 \text{rec}\ M\ N\ (\text{succ}\ L) = N (L,\ \text{rec}\ M\ N\ L)
 \end{cases}
+$$
+
+---
+
+```
+fun plus 0 n = n
+	| plus (succ m) n = succ (plus m n)
+```
+
+lambda astrazione
+
+```
+plus m n = rec m n (fn xy => succ y)
+```
+
+```
+fun twice 0 = 0
+	| twice (succ n) = succ(succ(twice(n)))
+```
+
+---
+
+Dimostrazione di:
+
+```
+twice n = plus n n
+```
+
+Usiamo l'[[induzione]]
+
+$$
+\frac{P(0) \quad P(n) \implies P(n+1)}{\forall n \quad P(n)}
+$$
+
+$$
+\text{twice}\ 0 \overset{?}{=} \text{plus}\ 0\ 0
+$$
+
+Si.
+
+Ipotesi induttiva: $\text{twice}\ n = \text{plus}\ n\ n$
+
+Possiamo dimostrare $\text{twice}(\text{succ}\ n) = \text{plus}(\text{succ}\ n,\ \text{succ}\ n)$ partendo dall'ipotesi induttiva?
+
+Sappiamo che $\text{twice}(\text{succ}\ n) = \text{succ}(\text{succ}(\text{twice}\ n))$, quindi sviluppiamo l'ipotesi induttiva:
+
+$$
+\text{twice}\ n = \text{plus}\ n\ n \to \text{twice}(\text{succ}\ n) = \text{succ}(\text{succ}(\text{twice}\ n)) \to \text{twice}(\text{succ}\ n) = \text{succ}(\text{succ}(\text{plus}\ n\ n))
+$$
+
+$\text{succ}$ e $\text{plus}$ non hanno priorità e $\text{succ}$ è commutativo.
+
+$$
+\text{succ}(\text{succ}(\text{twice}\ n)) = \text{succ}(\text{plus}\ (\text{succ}\ n)\ n) = \text{succ}(\text{plus}\ n\ (\text{succ}\ n)) = \text{plus}(\text{succ}\ n,\ \text{succ}\ m)
+$$
+
+$$
+\square
 $$

@@ -1,5 +1,5 @@
 ---
-updated_at: 2026-12-02T10:39:10.290+01:00
+updated_at: 2026-12-11T09:24:14.386+01:00
 ---
 > Tratta di come si modella la computazione e dei limiti della computazione.
 > [Materiale del corso](https://dventuri83.github.io/teaching/3_acc/), [Libro](https://archive.org/details/introduction-to-the-theory-of-computation-michael-sipser/mode/1up).
@@ -38,9 +38,12 @@ Libro di testo: *Sipser, Introduzione alla teoria della computazione.*
 	- [[macchina di Turing (TM)]]
 		- [[indecidibilità di A di TM]]
 		- [[riduzione]]
-	- [[riduzioni]]
 	- [[teorema dell'incompletezza di Goedel]]
-	- [[teoria dell'indecidibilità di Turing]]
 - [[complessità]]
 	- [[soddisfacibilità]]
 	- [[circuito booleano]]
+	- [[NP completezza]]
+	- [[teorema di Cook Levin]]
+	- [[Senza nome]]
+	- [[NP-difficile]]
+	- [[Teorema di Ledmer|Teorema di Ledmer]]

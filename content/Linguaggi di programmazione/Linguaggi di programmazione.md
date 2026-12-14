@@ -1,5 +1,5 @@
 ---
-updated_at: 2026-11-26T12:41:02.503+01:00
+updated_at: 2026-12-03T09:51:26.719+01:00
 ---
 > [Materiale del corso](http://wwwusers.di.uniroma1.it/~lpara) e [pdf](http://wwwusers.di.uniroma1.it/~lpara/DISPENSE/note.pdf)
 
@@ -12,7 +12,6 @@ updated_at: 2026-11-26T12:41:02.503+01:00
 		- [[algebra induttiva degli alberi binari (finiti)]]
 		- [[morfismi tra algebre]]
 		- [[lemma di Lamback]]
-		- [[Proto System T]]
 	- [[induzione completa]]
 	- [[induzione strutturale]]
 - Linguaggi:
@@ -31,7 +30,7 @@ updated_at: 2026-11-26T12:41:02.503+01:00
 		- [[valutazione lazy]]
 		- [[teorema dell'equivalenza tra lazy statica e eager]]
 	- [[effetto computazionale (side effect)]]
-	- Programmazione funzionale: La vediamo in due passi, prima passando per *EXP* e poi aumentandolo con le *funzioni*, creando *FUN*.
+	- [[linguaggi funzionali|Programmazione funzionale]]: La vediamo in due passi, prima passando per *EXP* e poi aumentandolo con le *funzioni*, creando *FUN*.
 		- il [[Linguaggio EXP]]
 		- il [[Linguaggio FUN]] ("definizione operazionale del lambda calculus")
 		- [[curryficazione]]
@@ -39,14 +38,19 @@ updated_at: 2026-11-26T12:41:02.503+01:00
 		- [[codifica di Church]]
 			- [[booleani di Church]]
 			- [[numerali di Church]]
-		- [[polimorfismo dei tipi]]
 		- [[lambda calcolo]]
 			- [[teoria dei tipi]]
-	- Programmazione imperativa: La vediamo in due passi, prima passando per *IMP* e poi aumentandolo con le *procedure*, creando *ALL*.
+			- [[lambda calcolo tipato semplice (F1)]]
+			- [[polimorfismo dei tipi]]
+			- [[lambda calcolo polimorfo (F2)]]
+	- [[linguaggi imperativi|Programmazione imperativa]]: La vediamo in due passi, prima passando per *IMP* e poi aumentandolo con le *procedure*, creando *ALL*.
 		- [[Linguaggio IMP]]
 		- [[Linguaggio ALL]]
 - [[logica]]
 	- [[logica di Hoare]] per dimostrare la correttezza dei linguaggi imperativi
-	- [[correttezza]]
+	- metodi formali
+		- [[correttezza]]
 		- [[metodo delle invarianti]]
-- [[Linguaggi di programmazione/Untitled|Untitled]]
+		- [[Proto System T]]
+		- System Tih 🥀
+		- [[Linguaggi di programmazione/Untitled|Untitled]]

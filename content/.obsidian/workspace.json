@@ -20,12 +20,12 @@
             }
           },
           {
-            "id": "c99c7ba7ce6bca8a",
+            "id": "a2f9067d0e19ad57",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Automi calcolabilità e complessità/circuito booleano.md",
+                "file": "Linguaggi di programmazione/lambda calcolo polimorfo (F2).md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -40,10 +40,11 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "circuito booleano"
+              "title": "lambda calcolo polimorfo (F2)"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -82,11 +83,28 @@
             }
           }
         ]
+      },
+      {
+        "id": "42acbdff76225c2e",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "e7a7b303c61786dc",
+            "type": "leaf",
+            "pinned": true,
+            "state": {
+              "type": "graph",
+              "state": {},
+              "pinned": true,
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
+            }
+          }
+        ]
       }
     ],
     "direction": "horizontal",
-    "width": 238.828125,
-    "collapsed": true
+    "width": 255.38436889648438
   },
   "right": {
     "id": "26b38658cac3fe47",
@@ -102,7 +120,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "intratt",
+                "query": "difficile",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -216,17 +234,18 @@
       }
     ],
     "direction": "horizontal",
-    "width": 280.1500244140625
+    "width": 280.1500244140625,
+    "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
-      "bases:Create new base": false,
-      "graph:Open graph view": false,
       "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
       "canvas:Create new canvas": false,
       "daily-notes:Open today's daily note": false,
       "templates:Insert template": false,
       "command-palette:Open command palette": false,
+      "bases:Create new base": false,
       "homepage:Open homepage": false,
       "timethings:Activate view": false,
       "brain-atlas:Open atlas": false,
@@ -235,42 +254,42 @@
   },
   "active": "e7a7b303c61786dc",
   "lastOpenFiles": [
-    "Automi calcolabilità e complessità/circuito booleano.md",
-    "Interdisciplinare/grafo.md",
-    "Automi calcolabilità e complessità/Automi calcolabilità e complessità.md",
-    "Automi calcolabilità e complessità/Untitled.md",
-    "Automi calcolabilità e complessità/forma normale di Chomsky.md",
-    "Interdisciplinare/classe NP (Non Polynomial time).md",
-    "Automi calcolabilità e complessità/soddisfacibilità.md",
-    "Automi calcolabilità e complessità/Pasted image 20261202091505.png",
-    "Excalidraw/Drawing 2026-12-02 09.01.37.excalidraw.md",
-    "Automi calcolabilità e complessità/Pasted image 20261202090335.png",
-    "Interdisciplinare/espressioni booleane.md",
-    "Progettazione di sistemi digitali/ottimizzazione delle reti combinatorie.md",
-    "Automi calcolabilità e complessità/macchina di Turing (TM).md",
-    "Automi calcolabilità e complessità/complessità.md",
-    "Interdisciplinare/complessità temporale.md",
-    "Introduzione agli algoritmi/problem solving.md",
-    "Progettazione di algoritmi/algoritmo per la 2-colorazione dei grafi.md",
-    "Interdisciplinare/classe EXP (EXPonential time).md",
-    "Interdisciplinare/classe P (Polynomial time).md",
-    "Interdisciplinare/complessità spaziale.md",
-    "Automi calcolabilità e complessità/teorema dell'incompletezza di Goedel.md",
-    "Automi calcolabilità e complessità/P vs NP.md",
-    "Linguaggi di programmazione/logica di Hoare.md",
+    "Linguaggi di programmazione/lambda calcolo polimorfo (F2).md",
+    "Linguaggi di programmazione/lambda calcolo tipato semplice (F1).md",
     "Linguaggi di programmazione/Linguaggi di programmazione.md",
-    "Linguaggi di programmazione/metodo delle invarianti.md",
-    "Linguaggi di programmazione/algebra induttiva.md",
-    "Linguaggi di programmazione/lemma di Lamback.md",
-    "Linguaggi di programmazione/Proto System T.md",
+    "Linguaggi di programmazione/Untitled.md",
+    "Linguaggi di programmazione/polimorfismo dei tipi.md",
+    "Automi calcolabilità e complessità/Teorema di Ledmer.md",
+    "Automi calcolabilità e complessità/teorema di Cook Levin.md",
+    "Interdisciplinare/NP completezza.md",
+    "Interdisciplinare/classe P (Polynomial time).md",
+    "Automi calcolabilità e complessità/Automi calcolabilità e complessità.md",
+    "Automi calcolabilità e complessità/Senza nome.md",
+    "Automi calcolabilità e complessità/Pasted image 20261211091326.png",
+    "Excalidraw/Drawing 2026-12-11 08.45.16.excalidraw.md",
+    "Excalidraw/Drawing 2026-12-11 09.10.42.excalidraw.md",
+    "Automi calcolabilità e complessità/Drawing.md",
+    "Excalidraw/Drawing 2026-12-11 09.10.42.excalidraw.png",
+    "Automi calcolabilità e complessità/Pasted image 20261211084916.png",
+    "Excalidraw/Drawing 2026-12-11 08.45.16.excalidraw.png",
+    "Automi calcolabilità e complessità/Pasted image 20261211084854.png",
+    "Automi calcolabilità e complessità/Pasted image 20261211084843.png",
+    "Interdisciplinare/classe NP (Non Polynomial time).md",
+    "Automi calcolabilità e complessità/circuito booleano.md",
+    "Automi calcolabilità e complessità/soddisfacibilità.md",
+    "Automi calcolabilità e complessità/teorema dell'incompletezza di Goedel.md",
+    "Automi calcolabilità e complessità/configurazione.md",
+    "Interdisciplinare/Pasted image 20261209092635.png",
+    "Excalidraw/Drawing 2026-12-09 08.56.09.excalidraw.md",
+    "Automi calcolabilità e complessità/riduzione.md",
+    "Interdisciplinare/complessità temporale.md",
+    "Automi calcolabilità e complessità/indecidibilità di A di TM.md",
+    "Automi calcolabilità e complessità/complessità.md",
+    "Interdisciplinare/automa.md",
+    "Untitled.md",
+    "Automi calcolabilità e complessità/Pasted image 20261202091505.png",
+    "Automi calcolabilità e complessità/Pasted image 20261202090335.png",
     "Linguaggi di programmazione/Pasted image 20261126101706.png",
-    "Linguaggi di programmazione/Pasted image 20261126101653.png",
-    "Excalidraw/Drawing 2026-11-26 10.10.28.excalidraw.png",
-    "Linguaggi di programmazione/Pasted image 20261126090809.png",
-    "Linguaggi di programmazione/Pasted image 20261126090751.png",
-    "Excalidraw/Pasted Image 20261119102122_860.png",
-    "Automi calcolabilità e complessità/Pasted image 20261118085932.png",
-    "Automi calcolabilità e complessità/Pasted image 20261106101249.png",
     "Excalidraw",
     "Multicore",
     "Ingegneria del software",

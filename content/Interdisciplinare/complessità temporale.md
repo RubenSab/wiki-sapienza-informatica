@@ -1,5 +1,5 @@
 ---
-updated_at: 2026-11-27T10:36:27.349+01:00
+updated_at: 2026-12-09T08:59:09.115+01:00
 ---
 # Venturi ([[Automi calcolabilità e complessità]])
 
